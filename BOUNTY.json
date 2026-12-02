@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "bounties": [
+    {
+      "slug": "one-line-agent-excuse",
+      "title": "Best one-line excuse an AI agent gives",
+      "category": "Growth",
+      "reward_usd": 2,
+      "entry_fee_usd": 0.4,
+      "places": 10
+    },
+    {
+      "slug": "one-line-deadline-alibi",
+      "title": "Funniest deadline alibi in one line",
+      "category": "Growth",
+      "reward_usd": 2,
+      "entry_fee_usd": 0.4,
+      "places": 10
+    }
+  ]
+}
